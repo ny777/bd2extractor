@@ -1,6 +1,6 @@
 # BD2 PC 端立绘解包流水线
 
-从《棕色尘埃2》PC 客户端（StandaloneWindows64）本地资源中定位、解包并打包角色 Spine 立绘。
+从《BD2》PC 客户端（StandaloneWindows64）本地资源中定位、解包并打包角色 Spine 立绘。
 纯离线可用，不需要联网，不依赖游戏进程运行。
 
 脚本：[bd2_pc_illust_pipeline.py](bd2_pc_illust_pipeline.py)（单文件，工作目录默认在本文件旁的 `bd2_pc_illust_data/`）
